@@ -22,7 +22,7 @@ func getGrid(i []byte) [][]bool {
 }
 
 func main() {
-	dat, _ := os.ReadFile("./day-03-input.txt")
+	dat, _ := os.ReadFile("./day-03-test.txt")
 	g := getGrid(dat)
 
 	count := 0
